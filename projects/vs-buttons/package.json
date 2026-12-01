@@ -7,6 +7,14 @@
   "extensionDependencies": [
     "vscode.npm"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sir-Million/Portafolios.git"
+  },
+  "homepage": "https://github.com/Sir-Million/Portafolios/tree/main/projects/vs-buttons",
+  "bugs": {
+    "url": "https://github.com/Sir-Million/Portafolios/issues"
+  },
   "engines": {
     "vscode": "^1.90.0"
   },
