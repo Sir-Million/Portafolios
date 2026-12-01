@@ -2,6 +2,7 @@
   "name": "portafolio-proyectos",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Portafolio web dinámico que muestra proyectos desde subcarpetas.",
   "main": "server.js",
   "scripts": {

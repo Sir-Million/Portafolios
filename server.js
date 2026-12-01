@@ -271,6 +271,14 @@ app.get("/projects/now-playing-overlay/overlay", (_request, response, next) => {
   });
 });
 
+app.get("/LICENSE", async (_request, response, next) => {
+  try {
+    response.type("text/plain").send(await fs.readFile(path.join(__dirname, "LICENSE"), "utf8"));
+  } catch (error) {
+    next(error);
+  }
+});
+
 app.use("/projects", express.static(projectsDirectory));
 app.use(express.static(publicDirectory));
 

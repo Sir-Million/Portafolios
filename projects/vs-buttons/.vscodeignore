@@ -3,3 +3,9 @@
 guia_package_scripts_panel.md
 **/*.test.js
 *.vsix
+index.html
+styles.css
+cover.svg
+project.json
+specifics.json
+!src/webview/styles.css

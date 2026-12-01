@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "slug": "vs-buttons",
+  "name": "ScriptBeacon",
+  "classification": "side-project",
+  "status": "in-progress",
+  "description": "ScriptBeacon presenta y ejecuta los scripts npm de los package.json detectados en el workspace.",
+  "purpose": "Reducir pasos repetitivos al trabajar con proyectos JavaScript y monorepos, manteniendo cada script vinculado al paquete que lo define.",
+  "function": "Una vista lateral busca package.json en las carpetas del workspace, muestra los scripts disponibles y solicita al proveedor npm de VS Code que ejecute el seleccionado en su directorio. La ejecución solo ocurre tras una acción explícita.",
+  "features": [
+    "Detecta package.json en todas las carpetas abiertas del workspace",
+    "Omite node_modules, .git, .next, dist, build, out y coverage",
+    "Actualiza el panel cuando se crean, editan o eliminan package.json",
+    "Usa tareas npm de VS Code con el directorio correspondiente a cada paquete",
+    "Valida solicitudes y deshabilita nombres de script no seguros",
+    "Incluye página informativa del portafolio y descarga del paquete VSIX"
+  ],
+  "creator": {
+    "name": "Imma Sir Million",
+    "handles": ["@immasirmillion", "@imma.sir.million", "@ClarkJs"]
+  },
+  "collaborators": [],
+  "dates": {
+    "started": "2026-12-01",
+    "lastUpdated": "2026-12-01"
+  },
+  "technologies": ["JavaScript", "Visual Studio Code API", "npm", "HTML", "CSS"],
+  "tags": ["vscode-extension", "npm-scripts", "developer-tools", "workspace"],
+  "links": {
+    "portfolio": "/projects/vs-buttons/",
+    "live": null,
+    "repository": "https://github.com/Sir-Million/Portafolios/tree/main/projects/vs-buttons",
+    "documentation": "/projects/vs-buttons/README.md"
+  },
+  "version": "0.1.2",
+  "license": "MIT",
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "version": "0.1.0",
+      "title": "Primera versión integrada",
+      "details": "Se implementó el panel lateral, la detección de paquetes, la ejecución mediante tareas npm de VS Code, la actualización automática y la página informativa del portafolio."
+    },
+    {
+      "date": "2026-12-01",
+      "version": "0.1.1",
+      "title": "Corrección del panel y nueva marca",
+      "details": "Se registra correctamente la vista Webview en VS Code y se publica la marca ScriptBeacon."
+    },
+    {
+      "date": "2026-12-01",
+      "version": "0.1.2",
+      "title": "Icono minimalista de marca",
+      "details": "Se incorpora un icono de faro para identificar ScriptBeacon en Visual Studio Code y Marketplace."
+    }
+  ]
+}

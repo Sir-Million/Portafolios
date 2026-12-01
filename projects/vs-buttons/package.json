@@ -1,9 +1,11 @@
 {
-  "name": "package-scripts-panel",
-  "displayName": "Package Scripts Panel",
+  "name": "script-beacon",
+  "displayName": "ScriptBeacon",
   "description": "Detect and run package.json scripts from a VS Code sidebar.",
-  "version": "0.1.0",
-  "publisher": "local-dev",
+  "version": "0.1.2",
+  "icon": "resources/icon.png",
+  "publisher": "ImmaSirMillion",
+  "license": "MIT",
   "extensionDependencies": [
     "vscode.npm"
   ],
@@ -30,7 +32,7 @@
       "activitybar": [
         {
           "id": "packageScriptsPanel",
-          "title": "Package Scripts",
+          "title": "ScriptBeacon",
           "icon": "resources/package-scripts.svg"
         }
       ]
@@ -39,14 +41,15 @@
       "packageScriptsPanel": [
         {
           "id": "packageScriptsPanel.view",
-          "name": "Scripts"
+          "name": "Scripts",
+          "type": "webview"
         }
       ]
     },
     "commands": [
       {
         "command": "packageScriptsPanel.refresh",
-        "title": "Package Scripts: Refresh",
+        "title": "ScriptBeacon: Refresh",
         "icon": "$(refresh)"
       }
     ],

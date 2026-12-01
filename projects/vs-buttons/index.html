@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090712" />
+    <meta name="description" content="ScriptBeacon encuentra y ejecuta scripts npm desde una vista lateral de Visual Studio Code." />
+    <title>ScriptBeacon — npm scripts en VS Code</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="/loading.css" />
+    <script src="/project-loader.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar al contenido</a>
+    <header class="topbar shell">
+      <a class="back-link" href="/" aria-label="Volver al portafolio"><span aria-hidden="true">←</span> PORTAFOLIO</a>
+      <span class="project-index"><i></i> EXTENSIÓN / VS CODE</span>
+      <span class="version-chip">0.1.2 · MVP</span>
+    </header>
+
+    <main id="content">
+      <section class="intro shell" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="overline"><span class="live-mark"></span> HERRAMIENTA DE DESARROLLO / EN PRUEBA</p>
+          <h1 id="page-title">Scripts,<br /><span>en marcha.</span></h1>
+          <p class="lead">Encuentra los scripts npm de tu workspace y ejecútalos desde una vista lateral de Visual Studio Code, sin cambiar de carpeta ni escribir el comando cada vez.</p>
+          <div class="route-chip"><span>WORKSPACE</span><code>package.json → scripts</code><b><i></i> BAJO DEMANDA</b></div>
+          <div class="actions">
+            <a class="primary-button" href="./script-beacon-0.1.2.vsix" download>Descargar extensión <span aria-hidden="true">↓</span></a>
+            <a class="secondary-button" href="https://github.com/Sir-Million/Portafolios/tree/main/projects/vs-buttons" target="_blank" rel="noreferrer">Ver código <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="safety-note">La extensión nunca ejecuta scripts al abrirse: cada tarea requiere que pulses su botón.</p>
+        </div>
+
+        <div class="art-panel" aria-label="Vista conceptual de ScriptBeacon">
+          <div class="art-orbit orbit-a"></div>
+          <div class="art-orbit orbit-b"></div>
+          <span class="art-cross cross-a" aria-hidden="true">✳</span>
+          <span class="art-cross cross-b" aria-hidden="true">+</span>
+          <div class="editor-window">
+            <div class="window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>SCRIPTBEACON</span><span>01 / 04</span></div>
+            <div class="window-body">
+              <span class="window-kicker">WORKSPACE · web-app</span>
+              <strong>Scripts</strong>
+              <div class="script-row"><b>▶ dev</b><code>npm run dev</code></div>
+              <div class="script-row"><b>▶ build</b><code>npm run build</code></div>
+              <div class="script-row"><b>▶ test</b><code>npm run test</code></div>
+              <span class="window-status"><i></i> LISTO PARA EJECUTAR</span>
+            </div>
+          </div>
+          <span class="art-caption caption-top">UNA VISTA / MUCHOS PAQUETES</span>
+          <span class="art-caption caption-bottom">JAVASCRIPT · NPM · VS CODE</span>
+        </div>
+      </section>
+
+      <section class="details-section shell" aria-labelledby="features-title">
+        <div class="section-topline"><span>QUÉ HACE</span><span>01 — 03</span></div>
+        <div class="section-heading">
+          <h2 id="features-title">Menos pasos.<br /><span>Más contexto.</span></h2>
+          <p>Útil para proyectos con varios paquetes: cada script conserva el directorio de trabajo de su propio package.json.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01 / DESCUBRIMIENTO</span>
+            <div class="feature-icon" aria-hidden="true">⌕</div>
+            <h3>Encuentra paquetes</h3>
+            <p>Busca package.json en todas las carpetas abiertas y excluye directorios generados o de dependencias.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02 / EJECUCIÓN</span>
+            <div class="feature-icon mint-icon" aria-hidden="true">▶</div>
+            <h3>Ejecuta con contexto</h3>
+            <p>Abre una tarea npm de VS Code en el directorio exacto del paquete seleccionado.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03 / ACTUALIZACIÓN</span>
+            <div class="feature-icon mint-icon" aria-hidden="true">↻</div>
+            <h3>Sigue los cambios</h3>
+            <p>El panel se actualiza al crear, modificar o eliminar package.json dentro del workspace.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="install-section" aria-labelledby="install-title">
+        <div class="shell install-layout">
+          <div>
+            <p class="overline"><span class="live-mark"></span> INSTALACIÓN LOCAL</p>
+            <h2 id="install-title">Pruébala<br /><span>en VS Code.</span></h2>
+            <p class="install-copy">Descarga el VSIX e instálalo en una versión de escritorio de Visual Studio Code. También puedes abrir la carpeta del proyecto y usar F5 para iniciar el Extension Development Host.</p>
+          </div>
+          <ol class="install-steps">
+            <li><span>01</span><div><strong>Descarga el VSIX</strong><p>Guarda el archivo de la extensión en tu equipo.</p></div></li>
+            <li><span>02</span><div><strong>Instálalo en VS Code</strong><p>Usa la paleta de comandos o ejecuta <code>code --install-extension script-beacon-0.1.2.vsix</code>.</p></div></li>
+            <li><span>03</span><div><strong>Abre ScriptBeacon</strong><p>Recarga VS Code, abre un workspace JavaScript y selecciona su icono en la Activity Bar.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="limits-section shell" aria-labelledby="limits-title">
+        <div class="section-topline"><span>ALCANCE DEL MVP</span><span>TRANSPARENCIA</span></div>
+        <div class="limits-panel">
+          <div><p class="overline">SEGURIDAD / COMPATIBILIDAD</p><h2 id="limits-title">Tú eliges<br /><span>qué ejecutar.</span></h2></div>
+          <ul>
+            <li>Solo workspace local en esta versión; los workspaces remotos no ejecutan scripts.</li>
+            <li>Los nombres con caracteres que podrían interpretarse por el shell aparecen deshabilitados.</li>
+            <li>Los scripts npm ejecutan comandos definidos por el proyecto. Revisa el contenido antes de pulsarlos.</li>
+            <li>Requiere el proveedor npm incluido en VS Code.</li>
+          </ul>
+        </div>
+        <div class="license-note"><span>LICENCIA</span><p>El portafolio y sus materiales originales se distribuyen bajo MIT. Los activos y marcas de terceros conservan sus propios términos.</p><a href="/LICENSE">Leer licencia <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </main>
+
+    <footer class="footer shell">
+      <span>SCRIPTBEACON <i>·</i> EXTENSIÓN DE VS CODE</span>
+      <a href="/">VOLVER A TODOS LOS PROYECTOS <b aria-hidden="true">↑</b></a>
+    </footer>
+    <div class="page-transition is-loading is-boot" id="page-transition" role="status" aria-live="polite" aria-label="Cargando proyecto">
+      <div class="transition-content"><div class="transition-mark-wrap"><img class="transition-mark" src="/assets/mark.svg" alt="" /></div><div class="transition-progress" aria-hidden="true"><span></span></div></div>
+    </div>
+  </body>
+</html>

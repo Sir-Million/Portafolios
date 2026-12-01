@@ -33,7 +33,7 @@
     "documentation": "/projects/now-playing-overlay/NOW_PLAYING_OVERLAY_SPEC.md"
   },
   "version": "0.2.0",
-  "license": null,
+  "license": "MIT",
   "updates": [
     {
       "date": "2026-11-30",

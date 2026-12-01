@@ -37,7 +37,7 @@ class PackageScriptsViewProvider {
 
   async handleMessage(message) {
     if (!message || typeof message !== "object" || Array.isArray(message)) {
-      console.warn("Package Scripts Panel recibió un mensaje inválido.");
+      console.warn("ScriptBeacon recibió un mensaje inválido.");
       return;
     }
 
@@ -51,7 +51,7 @@ class PackageScriptsViewProvider {
       return;
     }
 
-    console.warn("Package Scripts Panel recibió un tipo de mensaje desconocido.");
+    console.warn("ScriptBeacon recibió un tipo de mensaje desconocido.");
   }
 
   async refresh() {
@@ -64,7 +64,7 @@ class PackageScriptsViewProvider {
         view.webview.postMessage({ type: "packages", packages });
       }
     } catch (error) {
-      console.error("No se pudo actualizar Package Scripts Panel:", error);
+      console.error("No se pudo actualizar ScriptBeacon:", error);
       if (this.view === view) {
         view.webview.postMessage({
           type: "error",
@@ -135,7 +135,7 @@ class PackageScriptsViewProvider {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src ${webview.cspSource}; script-src 'nonce-${nonce}' ${webview.cspSource};">
   <link rel="stylesheet" href="${stylesUri}">
-  <title>Package Scripts</title>
+  <title>ScriptBeacon</title>
 </head>
 <body>
   <main>

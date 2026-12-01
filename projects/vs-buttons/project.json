@@ -1,0 +1,10 @@
+{
+  "title": "ScriptBeacon",
+  "description": "Encuentra y ejecuta scripts npm de todos los paquetes del workspace desde VS Code.",
+  "category": "Herramienta de desarrollo",
+  "status": "MVP local",
+  "tags": ["VS Code", "npm", "JavaScript", "Productividad"],
+  "order": 4,
+  "cover": "/projects/vs-buttons/cover.svg",
+  "visible": true
+}

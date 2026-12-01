@@ -32,7 +32,7 @@
     "documentation": null
   },
   "version": "0.3.0",
-  "license": null,
+  "license": "MIT",
   "updates": [
     {
       "date": "2026-11-16",
