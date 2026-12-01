@@ -1,0 +1,5 @@
+.vscode/**
+.gitignore
+guia_package_scripts_panel.md
+**/*.test.js
+*.vsix

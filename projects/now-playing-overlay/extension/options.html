@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Configurar Now Playing Overlay</title>
+    <link rel="stylesheet" href="extension.css" />
+    <script defer src="options.js"></script>
+  </head>
+  <body class="options">
+    <main class="options-shell">
+      <header class="options-header">
+        <div class="brand-mark" aria-hidden="true">▶</div>
+        <div><p class="eyebrow">EXTENSIÓN LOCAL · YOUTUBE</p><h1>Conexión con el portafolio</h1></div>
+      </header>
+
+      <section class="settings-card">
+        <p class="description">La extensión lee los metadatos visibles y el estado del reproductor de YouTube. El token solo autoriza el envío al servidor local; no se envían datos a servicios externos.</p>
+
+        <label class="field-label" for="server-origin">Servidor local</label>
+        <div class="server-address"><code id="server-origin">http://localhost:3001</code><span>Fijo para este proyecto</span></div>
+
+        <label class="field-label" for="token">Token local manual (opcional)</label>
+        <input id="token" name="token" type="password" inputmode="text" autocomplete="off" spellcheck="false" placeholder="Pega aquí el token del panel local si hace falta" />
+        <label class="show-token"><input id="show-token" type="checkbox" /><span>Mostrar token mientras lo escribo</span></label>
+
+        <div class="button-row">
+          <button class="button button-primary" id="check-server" type="button">Conectar automáticamente</button>
+          <button class="button button-quiet" id="save-token" type="button">Guardar token manual</button>
+        </div>
+        <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+        <a class="panel-link" href="http://localhost:3001/projects/now-playing-overlay/" target="_blank" rel="noreferrer">Abrir el panel para copiar el token ↗</a>
+      </section>
+
+      <section class="help-card">
+        <h2>Si la extensión no conecta</h2>
+        <ol>
+          <li>Inicia el portafolio con <code>npm run dev</code>.</li>
+          <li>Pulsa «Conectar automáticamente»; la extensión obtiene el token del servidor local.</li>
+          <li>Si acabas de actualizar la extensión, recarga la pestaña de YouTube.</li>
+          <li>En <code>chrome://extensions</code>, abre «Detalles» y luego «service worker / Inspeccionar» para ver errores de conexión.</li>
+          <li>El campo de token solo es necesario si quieres configurarlo manualmente desde el panel local.</li>
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>

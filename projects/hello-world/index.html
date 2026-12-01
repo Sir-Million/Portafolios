@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090712" />
+    <meta name="description" content="Demo técnica del portafolio: una página de proyecto independiente para comprobar rutas, estilos e interacciones." />
+    <title>Hello World — Demo técnica</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="/loading.css" />
+    <script src="./app.js" defer></script>
+    <script src="/project-loader.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar shell">
+      <a class="back-link" href="/" aria-label="Volver al portafolio"><span aria-hidden="true">←</span> PORTAFOLIO</a>
+      <span class="project-index"><i></i> DEMO TÉCNICA 01</span>
+      <button class="theme-button" id="theme-toggle" type="button" aria-label="Cambiar a tema claro" title="Cambiar tema">☼</button>
+    </header>
+
+    <main>
+      <section class="intro shell" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="overline"><span class="live-mark"></span> PROYECTO INDEPENDIENTE / EN PRUEBA</p>
+          <h1 id="page-title">Hello,<br /><span>mundo.</span></h1>
+          <p class="lead">Esta página es una demo técnica del portafolio. Comprueba que cada proyecto pueda vivir en su propia carpeta, abrirse desde una ruta independiente y tener sus propios estilos, recursos e interacciones.</p>
+          <div class="route-chip"><span>RUTA</span><code>/projects/hello-world/</code><b><i></i> ACTIVA</b></div>
+
+          <div class="hello-form">
+            <label for="visitor-name">PRUEBA UNA INTERACCIÓN</label>
+            <div class="input-row">
+              <input id="visitor-name" name="name" type="text" maxlength="32" placeholder="Escribe tu nombre" autocomplete="given-name" />
+              <button id="hello-button" type="button">Saludar <span aria-hidden="true">↗</span></button>
+            </div>
+            <p class="greeting" id="greeting" aria-live="polite">Hola, mundo.</p>
+          </div>
+        </div>
+
+        <div class="art-panel" aria-hidden="true">
+          <div class="art-orbit orbit-a"></div>
+          <div class="art-orbit orbit-b"></div>
+          <span class="art-cross cross-a">✳</span>
+          <span class="art-cross cross-b">✦</span>
+          <div class="demo-window">
+            <div class="window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>HELLO-WORLD</span><span>01 / 01</span></div>
+            <div class="window-body">
+              <span class="window-kicker">ARCHIVO DE PROYECTO</span>
+              <strong>index.html</strong>
+              <code><i>&lt;</i>main<i>&gt;</i> Hello, mundo. <i>&lt;/</i>main<i>&gt;</i></code>
+              <span class="window-status"><i></i> RUTA Y RECURSOS ACTIVOS</span>
+            </div>
+          </div>
+          <span class="art-caption caption-top">UNA CARPETA / UNA PÁGINA</span>
+          <span class="art-caption caption-bottom">HTML · CSS · JAVASCRIPT</span>
+        </div>
+      </section>
+
+      <section class="demo-section shell" aria-labelledby="demo-title">
+        <div class="section-topline"><span>QUÉ COMPRUEBA ESTA DEMO</span><span>01 — 03</span></div>
+        <div class="section-heading">
+          <h2 id="demo-title">Pequeña página.<br /><span>Sistema real.</span></h2>
+          <p>Una prueba visual y funcional de cómo se conectan los proyectos al archivo principal.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01 / DESCUBRIMIENTO</span>
+            <div class="feature-icon folder-icon" aria-hidden="true">↳</div>
+            <h3>La portada la encuentra</h3>
+            <p>El portafolio detecta esta carpeta y genera su tarjeta para acceder al proyecto.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02 / RUTA PROPIA</span>
+            <div class="feature-icon route-icon" aria-hidden="true">⌘</div>
+            <h3>Una página independiente</h3>
+            <p>Esta dirección carga su propio index, estilos y recursos sin mezclarlo con la portada.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03 / INTERACCIÓN</span>
+            <div class="feature-icon interaction-icon" aria-hidden="true">✳</div>
+            <h3>JavaScript en marcha</h3>
+            <p>Prueba el saludo, cambia el tema o elige otro acento: cada control responde aquí.</p>
+          </article>
+        </div>
+        <div class="demo-controls">
+          <div><span class="control-kicker">PERSONALIZA LA PRUEBA</span><p id="accent-status" aria-live="polite">Acento activo: violeta</p></div>
+          <button class="accent-button" id="accent-toggle" type="button"><span>✳</span> Cambiar acento</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer shell"><span>HELLO WORLD <i>·</i> DEMO TÉCNICA DEL PORTAFOLIO</span><a href="/">VOLVER A TODOS LOS PROYECTOS <b aria-hidden="true">↑</b></a></footer>
+    <div class="page-transition is-loading is-boot" id="page-transition" role="status" aria-live="polite" aria-label="Cargando proyecto">
+      <div class="transition-content"><div class="transition-mark-wrap"><img class="transition-mark" src="/assets/mark.svg" alt="" /></div><div class="transition-progress" aria-hidden="true"><span></span></div></div>
+    </div>
+  </body>
+</html>

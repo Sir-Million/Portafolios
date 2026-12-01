@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="70" x2="1050" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#241334"/>
+      <stop offset="1" stop-color="#090712"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="180" y1="190" x2="1060" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BF55FF"/>
+      <stop offset="1" stop-color="#7434B7"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v800H0z"/>
+  <circle cx="950" cy="170" r="220" fill="#50F2DE" fill-opacity=".08"/>
+  <rect x="82" y="82" width="1036" height="636" rx="18" fill="#100C1B" stroke="#CBB9FF" stroke-opacity=".3"/>
+  <path d="M82 144h1036" stroke="#CBB9FF" stroke-opacity=".25"/>
+  <circle cx="118" cy="113" r="7" fill="#BF55FF"/>
+  <circle cx="143" cy="113" r="7" fill="#50F2DE"/>
+  <text x="179" y="119" fill="#C2BAD2" font-family="monospace" font-size="16" letter-spacing="3">FRAME / VIDEO EDITOR</text>
+  <rect x="128" y="184" width="282" height="278" rx="10" fill="#151022" stroke="#CBB9FF" stroke-opacity=".2"/>
+  <text x="154" y="222" fill="#C2BAD2" font-family="monospace" font-size="15" letter-spacing="2">BIBLIOTECA</text>
+  <rect x="154" y="248" width="230" height="68" rx="5" fill="#241634"/>
+  <rect x="154" y="330" width="230" height="68" rx="5" fill="#1C1428"/>
+  <rect x="448" y="184" width="622" height="278" rx="10" fill="#090712" stroke="#CBB9FF" stroke-opacity=".2"/>
+  <circle cx="759" cy="322" r="70" fill="url(#violet)"/>
+  <path d="m746 290 47 32-47 32v-64Z" fill="#F4EFFF"/>
+  <text x="154" y="520" fill="#C2BAD2" font-family="monospace" font-size="15" letter-spacing="2">LÍNEA DE TIEMPO</text>
+  <path d="M154 548h894M154 600h894M154 652h894" stroke="#CBB9FF" stroke-opacity=".2"/>
+  <rect x="220" y="557" width="320" height="34" rx="5" fill="url(#violet)"/>
+  <rect x="562" y="557" width="226" height="34" rx="5" fill="#50F2DE" fill-opacity=".8"/>
+  <rect x="315" y="609" width="400" height="34" rx="5" fill="#BF55FF" fill-opacity=".45"/>
+  <rect x="440" y="661" width="385" height="34" rx="5" fill="#7565A2"/>
+  <path d="M442 533v164" stroke="#50F2DE" stroke-width="3"/>
+</svg>

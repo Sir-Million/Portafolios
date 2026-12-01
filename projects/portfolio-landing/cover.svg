@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#211136"/><stop offset=".55" stop-color="#100C1B"/><stop offset="1" stop-color="#090712"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(270 0 0 220 865 195)" gradientUnits="userSpaceOnUse"><stop stop-color="#BF55FF" stop-opacity=".62"/><stop offset="1" stop-color="#BF55FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="title" x1="140" y1="300" x2="890" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#F4EFFF"/><stop offset=".58" stop-color="#BF55FF"/><stop offset="1" stop-color="#50F2DE"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v720H0z"/><path fill="url(#glow)" d="M0 0h1200v720H0z"/>
+  <circle cx="905" cy="345" r="236" stroke="#BF55FF" stroke-opacity=".35"/><circle cx="905" cy="345" r="194" stroke="#50F2DE" stroke-opacity=".3" stroke-dasharray="5 12"/>
+  <ellipse cx="905" cy="345" rx="280" ry="91" stroke="#F4EFFF" stroke-opacity=".42" transform="rotate(-28 905 345)"/>
+  <rect x="710" y="231" width="390" height="228" rx="8" fill="#100C1B" fill-opacity=".88" stroke="#D9BCFF" stroke-opacity=".72" transform="rotate(-5 710 231)"/>
+  <path stroke="#D9BCFF" stroke-opacity=".2" d="m704 278 387-34"/><circle cx="734" cy="257" r="5" fill="#FF648B"/><circle cx="750" cy="255" r="5" fill="#FFCF70"/><circle cx="766" cy="254" r="5" fill="#50F2DE"/>
+  <text x="772" y="325" fill="#A99CB8" font-family="monospace" font-size="13" letter-spacing="3" transform="rotate(-5 772 325)">PROYECTO PRINCIPAL</text>
+  <text x="770" y="390" fill="url(#title)" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-3" transform="rotate(-5 770 390)">PORTAFOLIO</text>
+  <text x="104" y="138" fill="#50F2DE" font-family="monospace" font-size="14" letter-spacing="4">01 / IMPORTANTE</text>
+  <text x="100" y="333" fill="url(#title)" font-family="Arial,sans-serif" font-size="92" font-weight="700" letter-spacing="-8">Ideas con</text>
+  <text x="100" y="429" fill="#F4EFFF" font-family="Arial,sans-serif" font-size="92" font-weight="700" letter-spacing="-8">vida propia.</text>
+  <text x="104" y="497" fill="#B8ADCA" font-family="monospace" font-size="15" letter-spacing="3">LA LANDING QUE YA ESTÁS EXPLORANDO</text>
+</svg>

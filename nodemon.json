@@ -1,0 +1,9 @@
+{
+  "watch": ["server.js", "server-network.js", "public", "projects"],
+  "ext": "js,css,html,json,svg,png,jpg,jpeg,webp,avif,gif",
+  "ignore": ["node_modules/**", "**/.git/**"],
+  "delay": "500ms",
+  "env": {
+    "NODE_ENV": "development"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Now Playing Overlay",
+  "description": "Panel local para preparar una tarjeta de reproducción de YouTube para OBS.",
+  "category": "Herramienta local",
+  "status": "En desarrollo",
+  "tags": ["OBS", "YouTube", "Streaming", "JavaScript"],
+  "order": 3,
+  "cover": "/projects/now-playing-overlay/cover.svg",
+  "visible": true
+}

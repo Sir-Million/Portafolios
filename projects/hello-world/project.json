@@ -1,0 +1,10 @@
+{
+  "title": "Hello World",
+  "description": "Demo técnica para comprobar la detección automática del proyecto, su ruta independiente y las interacciones de la página.",
+  "category": "Por diversión",
+  "status": "Demo técnica",
+  "tags": ["HTML", "CSS", "JavaScript", "Demo"],
+  "order": 1,
+  "cover": "/projects/hello-world/cover.svg",
+  "visible": true
+}

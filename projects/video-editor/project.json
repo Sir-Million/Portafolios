@@ -1,0 +1,10 @@
+{
+  "title": "Editor de video",
+  "description": "Un espacio local para organizar medios y montar clips en una línea de tiempo multipista.",
+  "category": "Proyecto principal",
+  "status": "Prototipo",
+  "tags": ["Video", "Edición", "JavaScript"],
+  "order": 2,
+  "cover": "/projects/video-editor/cover.svg",
+  "visible": true
+}

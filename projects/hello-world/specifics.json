@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "slug": "hello-world",
+  "name": "Hello World",
+  "classification": "side-project",
+  "status": "demo",
+  "description": "Demo técnica e interactiva para comprobar cómo el portafolio detecta, muestra y abre páginas independientes desde su propia carpeta.",
+  "purpose": "Servir como prueba funcional del sistema de proyectos y como ejemplo de las interacciones que puede contener una página hija.",
+  "function": "Expone una ruta independiente; permite probar un saludo personalizado, cambiar entre tema oscuro y claro, y alternar acentos de color.",
+  "features": [
+    "Detección automática de la carpeta y generación de una tarjeta en el portafolio",
+    "Ruta independiente con index, estilos y recursos propios",
+    "Saludo personalizado a partir del nombre escrito",
+    "Tema oscuro por defecto con alternancia a tema claro",
+    "Selector de acentos de color",
+    "Diseño adaptable a pantallas pequeñas y grandes"
+  ],
+  "creator": {
+    "name": "Imma Sir Million",
+    "handles": ["@immasirmillion", "@imma.sir.million", "@ClarkJs"]
+  },
+  "collaborators": [],
+  "dates": {
+    "started": "2026-11-16",
+    "lastUpdated": "2026-11-16"
+  },
+  "technologies": ["HTML", "CSS", "JavaScript"],
+  "tags": ["demo-tecnica", "interfaz", "responsive", "for-fun"],
+  "links": {
+    "portfolio": "/projects/hello-world/",
+    "live": null,
+    "repository": null,
+    "documentation": null
+  },
+  "version": "0.3.0",
+  "license": null,
+  "updates": [
+    {
+      "date": "2026-11-16",
+      "version": "0.1.0",
+      "title": "Primera demo interactiva",
+      "details": "Se creó la página independiente con saludo personalizado, temas y acentos de color."
+    },
+    {
+      "date": "2026-11-16",
+      "version": "0.2.0",
+      "title": "Portada para el portafolio",
+      "details": "Se añadió una ilustración propia para presentar el proyecto en la galería."
+    },
+    {
+      "date": "2026-11-16",
+      "version": "0.3.0",
+      "title": "Alineación visual y propósito técnico",
+      "details": "Se adoptó la estética violeta y neón del portafolio, se aclaró la función de demo técnica y el tema oscuro quedó como predeterminado."
+    }
+  ]
+}

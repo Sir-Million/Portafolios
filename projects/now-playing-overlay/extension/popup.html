@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diagnóstico Now Playing</title>
+    <link rel="stylesheet" href="extension.css" />
+    <script defer src="popup.js"></script>
+  </head>
+  <body class="popup">
+    <header class="popup-header">
+      <div class="brand-mark" aria-hidden="true">▶</div>
+      <div><p class="eyebrow">YOUTUBE → OBS</p><h1>Now Playing</h1></div>
+      <button class="icon-button" id="refresh" type="button" aria-label="Actualizar diagnóstico" title="Actualizar">↻</button>
+    </header>
+
+    <section class="connection-list" aria-label="Conexiones">
+      <div class="connection-row"><span><i id="server-dot"></i>Servidor local</span><strong id="server-status">Sin probar</strong></div>
+      <div class="connection-row"><span><i id="extension-dot"></i>Reproductor YouTube</span><strong id="source-status">Esperando</strong></div>
+    </section>
+
+    <section class="current-box">
+      <p class="eyebrow">ÚLTIMA DETECCIÓN</p>
+      <strong id="current-title">Aún no se detecta un vídeo</strong>
+      <div class="current-meta"><span id="current-playback">Sin reproducción</span><span id="last-event">Sin eventos</span></div>
+    </section>
+
+    <div class="action-row">
+      <button class="button button-primary" id="check-server" type="button">Conectar servidor</button>
+      <button class="button button-quiet" id="open-options" type="button">Configurar</button>
+    </div>
+
+    <section class="debug-grid" aria-label="Contadores de diagnóstico">
+      <div><span>Enviados</span><strong id="sent-count">0</strong></div>
+      <div><span>Fallidos</span><strong id="failed-count">0</strong></div>
+      <div><span>Pestañas YouTube</span><strong id="tab-count">0</strong></div>
+      <div><span>HTTP reciente</span><strong id="http-status">—</strong></div>
+    </section>
+
+    <p class="error-message" id="last-error" role="status" hidden></p>
+
+    <section class="log-section">
+      <div class="log-heading"><h2>Actividad reciente</h2><button class="text-button" id="copy-report" type="button">Copiar informe</button></div>
+      <ol class="log-list" id="log-list"><li class="log-empty">Todavía no hay eventos registrados.</li></ol>
+    </section>
+
+    <footer class="popup-footer">
+      <a href="http://localhost:3001/projects/now-playing-overlay/" target="_blank" rel="noreferrer">Abrir panel local ↗</a>
+      <button class="text-button" id="clear-logs" type="button">Limpiar eventos</button>
+    </footer>
+    <div class="toast" id="toast" role="status" hidden></div>
+  </body>
+</html>

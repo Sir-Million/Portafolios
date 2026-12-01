@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27213A"/>
+      <stop offset="1" stop-color="#101116"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="400" y1="280" x2="850" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9A5FF"/>
+      <stop offset="1" stop-color="#7758D8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v800H0z"/>
+  <circle cx="1020" cy="145" r="205" fill="#8068D8" fill-opacity=".12"/>
+  <rect x="106" y="106" width="988" height="588" rx="26" fill="#17181F" stroke="#FFFFFF" stroke-opacity=".14"/>
+  <text x="154" y="173" fill="#AFA6C7" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">NOW PLAYING / OBS</text>
+  <rect x="154" y="222" width="892" height="76" rx="14" fill="#22232C"/>
+  <circle cx="190" cy="260" r="7" fill="#43C58A"/>
+  <text x="212" y="266" fill="#F2F1F7" font-family="Arial,sans-serif" font-size="19">SERVIDOR LOCAL</text>
+  <text x="925" y="266" fill="#AAA8B5" font-family="Arial,sans-serif" font-size="15">Esperando fuente</text>
+  <rect x="154" y="332" width="518" height="278" rx="16" fill="#111217" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <rect x="183" y="361" width="96" height="96" rx="12" fill="url(#accent)"/>
+  <path d="m222 389 34 20-34 20v-40Z" fill="#F7F5FF"/>
+  <text x="302" y="382" fill="#B2A3F2" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">YOUTUBE</text>
+  <text x="302" y="418" fill="#F2F1F7" font-family="Arial,sans-serif" font-size="21" font-weight="700">Tu reproducción actual</text>
+  <text x="302" y="447" fill="#AAA8B5" font-family="Arial,sans-serif" font-size="15">lista para OBS</text>
+  <rect x="183" y="558" width="460" height="3" rx="1.5" fill="#34343F"/>
+  <rect x="183" y="558" width="174" height="3" rx="1.5" fill="#9A80FF"/>
+  <rect x="702" y="332" width="344" height="278" rx="16" fill="#22232C"/>
+  <text x="732" y="379" fill="#AAA8B5" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">VISTA PREVIA</text>
+  <rect x="732" y="414" width="284" height="122" rx="12" fill="#111217" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <rect x="749" y="431" width="88" height="88" rx="8" fill="url(#accent)"/>
+  <rect x="854" y="439" width="137" height="8" rx="4" fill="#F2F1F7"/>
+  <rect x="854" y="458" width="99" height="6" rx="3" fill="#AAA8B5"/>
+  <rect x="854" y="500" width="137" height="3" rx="1.5" fill="#34343F"/>
+  <text x="732" y="574" fill="#AAA8B5" font-family="Arial,sans-serif" font-size="14">520 × 150 · Fondo transparente</text>
+</svg>

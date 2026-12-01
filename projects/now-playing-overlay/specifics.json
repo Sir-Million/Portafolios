@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "now-playing-overlay",
+  "name": "Now Playing Overlay",
+  "classification": "side-project",
+  "status": "in-progress",
+  "description": "Panel local y overlay transparente que preparan una tarjeta de reproducción de YouTube para mostrarla en OBS.",
+  "purpose": "Mostrar automáticamente la reproducción actual durante transmisiones o grabaciones, manteniendo el procesamiento en el equipo local.",
+  "function": "La extensión MV3 observa el reproductor visible de YouTube y envía sus metadatos y estado, autenticados, al servidor del portafolio. El servidor conserva las preferencias visuales y distribuye la reproducción al panel y a una página de overlay transparente para OBS.",
+  "features": [
+    "Panel de control con conexión, estado de reproducción y diagnóstico",
+    "Vista previa compartida con la tarjeta usada por el overlay",
+    "Personalización persistente de colores, tipografía y elementos visibles",
+    "Página de overlay con fondo transparente y sincronización en tiempo real",
+    "API local protegida por un token para recibir eventos de la extensión",
+    "Popup de diagnóstico con conexión, errores, contadores y actividad reciente"
+  ],
+  "creator": {
+    "name": "Imma Sir Million",
+    "handles": ["@immasirmillion", "@imma.sir.million", "@ClarkJs"]
+  },
+  "collaborators": [],
+  "dates": {
+    "started": "2026-11-30",
+    "lastUpdated": "2026-11-30"
+  },
+  "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express", "WebSocket"],
+  "tags": ["now-playing", "obs", "youtube", "overlay", "herramienta-local"],
+  "links": {
+    "portfolio": "/projects/now-playing-overlay/",
+    "live": null,
+    "repository": null,
+    "documentation": "/projects/now-playing-overlay/NOW_PLAYING_OVERLAY_SPEC.md"
+  },
+  "version": "0.2.0",
+  "license": null,
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "version": "0.1.0",
+      "title": "Panel y overlay locales",
+      "details": "Se añadieron el panel, la vista previa, la configuración persistente, el overlay transparente y los endpoints locales para la futura extensión."
+    },
+    {
+      "date": "2026-11-30",
+      "version": "0.2.0",
+      "title": "Extensión MV3 y diagnóstico",
+      "details": "Se añadió el manifiesto cargable, el detector de YouTube, el envío autenticado de estados y un popup para depurar la conexión y los eventos."
+    }
+  ]
+}

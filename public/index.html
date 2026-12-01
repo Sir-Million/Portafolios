@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090712" />
+    <meta name="description" content="Proyectos web en marcha y experimentos hechos por diversión." />
+    <title>Proyectos web — Portafolio</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="header-inner shell">
+        <a class="wordmark" href="#top" aria-label="Portafolio, inicio"><img class="wordmark-mark" src="/assets/mark.svg" alt="" /><span>PROYECTOS<span class="wordmark-dot">/</span>WEB</span></a>
+        <nav class="top-nav" aria-label="Navegación principal">
+          <a href="#projects"><span>01</span> Proyectos</a>
+          <a href="#about"><span>02</span> El espacio</a>
+          <a href="#creator"><span>03</span> Contacto</a>
+        </nav>
+        <a class="header-count" href="#projects"><span class="count-indicator"></span><span id="nav-count">00</span> EN EL ARCHIVO</a>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow enter" style="--enter-delay: 100ms"><span class="eyebrow-mark"></span> UN ARCHIVO VIVO DE IDEAS WEB</p>
+          <h1 class="enter" style="--enter-delay: 220ms" id="hero-title">Ideas con<br />vida <span>propia.</span></h1>
+          <p class="hero-description enter" style="--enter-delay: 360ms">Proyectos en los que estamos trabajando y cosas que hicimos solo para ver qué pasaba.</p>
+          <a class="hero-cta enter" style="--enter-delay: 480ms" href="#projects">Explorar proyectos <span aria-hidden="true">↘</span></a>
+          <div class="hero-footnote enter" style="--enter-delay: 600ms"><span>DISEÑO + CÓDIGO</span><span>HECHO CON CURIOSIDAD</span></div>
+        </div>
+
+        <a class="hero-art enter" style="--enter-delay: 280ms" id="hero-preview" href="#projects" aria-label="Explorar proyectos">
+          <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
+          <span class="art-cross cross-a">✳</span><span class="art-cross cross-b">+</span>
+          <span class="art-index">FIG. 001<br /><span>WEB / PLAY</span></span>
+          <span class="hero-cover" id="hero-cover"><span class="cover-fallback">IDEAS<br /><i>IN MOTION</i></span></span>
+          <span class="art-caption"><span>PROYECTO DESTACADO</span><span id="hero-project-name">EN EXPLORACIÓN ↗</span></span>
+        </a>
+        <span class="hero-side-note" aria-hidden="true">PORTAFOLIO DIGITAL · 2026</span>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="shell">
+          <div class="section-heading" data-reveal>
+            <div>
+              <p class="section-kicker"><span>01 /</span> EL ARCHIVO</p>
+              <h2 id="projects-title">Proyectos <span>seleccionados</span><b>.</b></h2>
+            </div>
+            <p class="section-summary">En marcha, terminados o creados por pura curiosidad.</p>
+          </div>
+
+          <div class="gallery-toolbar" data-reveal style="--reveal-delay: 80ms">
+            <div class="filter-list" id="project-filters" role="group" aria-label="Filtrar proyectos"></div>
+            <span class="project-count" id="project-count">CARGANDO</span>
+          </div>
+          <div class="project-grid" id="project-grid" aria-live="polite"></div>
+
+          <div class="empty-state" id="empty-state" hidden>
+            <span class="empty-mark">✳</span>
+            <p class="section-kicker"><span>01 /</span> EL ARCHIVO</p>
+            <h3>Las ideas están<br />tomando forma.</h3>
+            <p>Aquí aparecerán proyectos activos y experimentos hechos por diversión.</p>
+          </div>
+          <div class="load-error" id="load-error" hidden role="status">No pudimos cargar los proyectos. Recarga la página para intentarlo de nuevo.</div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="shell about-inner">
+          <div class="about-intro" data-reveal>
+            <p class="section-kicker"><span>02 /</span> POR QUÉ EXISTE</p>
+            <h2 id="about-title">Ideas en marcha.<br /><span>Curiosidad en práctica.</span></h2>
+            <p>Este espacio reúne proyectos que resuelven algo, preguntas que merecen una prueba y pequeños experimentos que enseñan mientras se construyen.</p>
+          </div>
+          <div class="about-principles" aria-label="Cómo cobran vida las ideas">
+            <article class="principle-card" data-reveal style="--reveal-delay: 70ms">
+              <span class="principle-number">01</span><span class="principle-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11.5"/><circle cx="16" cy="16" r="6.5"/><path d="m12.5 16 2.4 2.4 5-5"/></svg></span>
+              <h3>Resolver</h3><p>Una necesidad concreta puede convertirse en una herramienta web clara, útil y fácil de probar.</p>
+            </article>
+            <article class="principle-card" data-reveal style="--reveal-delay: 130ms">
+              <span class="principle-number">02</span><span class="principle-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 8.5c-3.2-2.5-7.1-3.1-11-1.8v17c4-.9 7.8-.1 11 2.3 3.2-2.4 7-3.2 11-2.3v-17c-3.9-1.3-7.8-.7-11 1.8Z"/><path d="M16 9v17M8.5 12.5c1.8-.2 3.5.1 5 1M23.5 12.5c-1.8-.2-3.5.1-5 1"/></svg></span>
+              <h3>Aprender</h3><p>Construir algo real permite explorar tecnologías, tomar decisiones y mejorar con cada versión.</p>
+            </article>
+            <article class="principle-card" data-reveal style="--reveal-delay: 190ms">
+              <span class="principle-number">03</span><span class="principle-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4.5v7M16 20.5v7M4.5 16h7M20.5 16h7M7.9 7.9l5 5m6.2 6.2 5 5m0-16.2-5 5m-6.2 6.2-5 5"/><circle cx="16" cy="16" r="3.2"/></svg></span>
+              <h3>Experimentar</h3><p>No todo necesita ser un producto enorme: a veces una idea divertida ya vale el viaje.</p>
+            </article>
+          </div>
+          <div class="idea-path" data-reveal style="--reveal-delay: 240ms" aria-label="Del primer concepto a una idea en evolución">
+            <span>UNA PREGUNTA</span><i aria-hidden="true"></i><span>UN PROTOTIPO</span><i aria-hidden="true"></i><span class="path-highlight">ALGO QUE PUEDES PROBAR ↗</span>
+          </div>
+          <a class="back-top" data-reveal href="#projects">EXPLORAR EL ARCHIVO <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="creator-section" id="creator" aria-labelledby="creator-title">
+        <div class="shell creator-layout">
+          <div class="creator-heading" data-reveal>
+            <p class="section-kicker"><span>03 /</span> DETRÁS DE LAS IDEAS</p>
+            <h2 id="creator-title">Una persona.<br /><span>Muchas pestañas.</span></h2>
+            <p class="creator-note">Diseño, código y curiosidad, reunidos en proyectos que puedes explorar.</p>
+            <div class="creator-orbit" aria-hidden="true"><span class="orbit-core">JS</span><i></i><b>✳</b></div>
+            <aside class="collab-callout" data-reveal style="--reveal-delay: 180ms"><span class="collab-spark" aria-hidden="true">✳</span><div><p class="section-kicker">¿TIENES UNA IDEA?</p><h4>Hagamos que pase.</h4><p>Propón un proyecto, comparte algo que te gustaría ver en la comunidad o simplemente inicia una conversación.</p></div><a href="https://discord.gg/F2ZhacxccA" target="_blank" rel="noreferrer">IR A DISCORD <span aria-hidden="true">↗</span></a></aside>
+          </div>
+          <div class="creator-content" data-reveal style="--reveal-delay: 100ms">
+            <div class="creator-card">
+              <div class="creator-card-top"><span class="online-dot"></span><span>AHORA MISMO</span><span class="creator-card-mark">✳</span></div>
+              <p class="creator-signature">Imma Sir Million<br/><span>Clark Obe Arellano</span></p>
+              <p class="creator-letter">Me gusta convertir ideas en experiencias que se puedan explorar, probar y mejorar. Aquí comparto tanto el trabajo que sigue en marcha como los experimentos que hago por curiosidad: cada proyecto es una oportunidad para aprender y darle forma a algo con código.</p>
+              <div class="creator-interests"><span>WEB DEV</span><span>IDEAS EN PROGRESO</span><span>PROYECTOS FOR FUN</span></div>
+            </div>
+            <div class="contact-heading"><div><p class="section-kicker">CADA RED TIENE SU PROPIO ESPACIO</p><h3>¿Qué te interesa explorar?</h3><p>Elige el canal según lo que quieras ver, compartir o construir.</p></div><span aria-hidden="true">↓</span></div>
+            <div class="contact-grid" aria-label="Redes sociales y contacto">
+              <a class="contact-card social-x" href="https://x.com/immasirmillion" target="_blank" rel="noreferrer">
+                <span class="social-art" aria-hidden="true"><img class="brand-logo brand-x" src="/assets/social/x.svg" alt="" /><span class="social-art-label">01 / VIDA PROFESIONAL</span></span>
+                <span class="contact-details"><strong>X · profesión</strong><small>@immasirmillion</small><em>Actualizaciones de mi día a día como profesional: avances, aprendizajes y trabajo en curso. La cuenta está empezando a tomar vida.</em></span><span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-card social-instagram" href="https://www.instagram.com/imma.sir.million/" target="_blank" rel="noreferrer">
+                <span class="social-art instagram-art" aria-hidden="true"><img class="brand-logo brand-instagram" src="/assets/social/instagram.svg" alt="" /><span class="social-art-label">02 / VIDA PERSONAL</span></span>
+                <span class="contact-details"><strong>Instagram · Clark</strong><small>@imma.sir.million</small><em>Mi lado personal: momentos, gustos y cosas que me representan fuera del desarrollo.</em></span><span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-card social-youtube" href="https://www.youtube.com/@ClarkJs" target="_blank" rel="noreferrer">
+                <span class="social-art" aria-hidden="true"><img class="brand-logo brand-youtube" src="/assets/social/youtube.svg" alt="" /><span class="youtube-hover-name">ClarkJs</span><span class="social-art-label">03 / VIDEOS Y CURIOSIDADES</span></span>
+                <span class="contact-details"><strong>YouTube · ClarkJs</strong><small>@ClarkJs</small><em>Videos desarrollando proyectos, jugando videojuegos, hablando de noticias y de otros temas que me interesan.</em></span><span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-card social-discord" href="https://discord.gg/F2ZhacxccA" target="_blank" rel="noreferrer">
+                <span class="social-art discord-art" aria-hidden="true"><img class="brand-logo brand-discord" src="/assets/social/discord.svg" alt="" /><span class="discord-bubble"><i></i><i></i><i></i></span><span class="social-art-label">04 / COMUNIDAD</span></span>
+                <span class="contact-details"><strong>Discord · Comunidad</strong><small>Únete al servidor</small><em>La meta es construir una comunidad activa donde compartir ideas y hacer proyectos que le entusiasmen a la gente.</em></span><span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner"><a class="wordmark footer-wordmark" href="#top"><img class="wordmark-mark" src="/assets/mark.svg" alt="" /><span>CLARK OBE ARELLANO<br /><span class="footer-alias">IMMA SIR MILLION · WEB DEV</span></span></a><p>© <span id="year"></span> · IDEAS EN CONSTRUCCIÓN</p><a class="footer-contact" href="https://x.com/immasirmillion" target="_blank" rel="noreferrer" aria-label="Contactar a Clark en X">HABLEMOS <span aria-hidden="true">↗</span></a></div>
+    </footer>
+    <div class="page-transition is-loading is-boot" id="page-transition" role="status" aria-live="polite" aria-label="Cargando portafolio">
+      <div class="transition-content">
+        <div class="transition-mark-wrap"><img class="transition-mark" src="/assets/mark.svg" alt="" /></div>
+        <span class="transition-kicker"><span id="transition-kicker">PROYECTO WEB</span> <i></i> PORTAFOLIO</span>
+        <p class="transition-title">Abriendo<span>.</span></p>
+        <p class="transition-copy" id="transition-copy">Preparando el proyecto</p>
+        <div class="transition-progress" aria-hidden="true"><span id="transition-progress"></span></div>
+        <span class="transition-footnote" id="transition-footnote">PROYECTO / 01</span>
+      </div>
+    </div>
+    <div class="current-page-notice" id="current-page-notice" role="status" aria-live="polite" hidden>
+      <div class="current-page-notice-card">
+        <span class="notice-kicker">PROYECTO PRINCIPAL <i></i> LANDING</span>
+        <p class="notice-title"><span>YA</span><span>ESTÁS</span><span>AQUÍ<span class="notice-period">.</span></span></p>
+        <p class="notice-copy">Esta es la página que intentaste abrir.<br />Ya estás explorándola.</p>
+        <span class="notice-hint">PULSA ESC O HAZ CLIC PARA CONTINUAR</span>
+      </div>
+    </div>
+  </body>
+</html>

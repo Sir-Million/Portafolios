@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#100e14" />
+    <meta name="description" content="Editor de video personal en desarrollo: organiza medios y edita en una línea de tiempo multipista." />
+    <title>Editor de video — Portafolio</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="editor-header" id="editor-sidebar">
+      <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Cerrar menú">×</button>
+      <a class="wordmark" href="/" aria-label="Volver al portafolio"><img src="/assets/mark.svg" alt="" /><span>PROYECTOS<span>/</span>WEB</span></a>
+      <div class="project-name"><span class="live-dot"></span><span>EDITOR DE VIDEO</span><small>PROTOTIPO LOCAL</small></div>
+      <div class="header-actions">
+        <span id="save-status" role="status">Cargando proyecto…</span>
+        <button class="button button-muted" id="new-project" type="button">Nuevo proyecto</button>
+        <button class="button button-primary" id="save-project" type="button" title="Guarda el proyecto y sube los medios pendientes">Guardar y subir</button>
+        <a class="back-link" href="/">Portafolio ↗</a>
+      </div>
+    </header>
+
+    <button class="mobile-menu-toggle" id="sidebar-open" type="button" aria-label="Abrir menú" aria-controls="editor-sidebar" aria-expanded="false">
+      <img src="/assets/mark.svg" alt="" />
+    </button>
+
+    <main class="editor-shell" id="editor-app">
+      <section class="workbench" aria-label="Área de edición">
+        <aside class="panel media-panel" aria-labelledby="media-title">
+          <div class="panel-heading">
+            <div><p class="eyebrow">01 / ARCHIVO</p><h1 id="media-title">Medios</h1></div>
+            <label class="icon-button import-button" for="media-input" title="Importar archivos" aria-label="Importar archivos">+</label>
+            <input id="media-input" type="file" accept="video/*,audio/*,image/*" multiple hidden />
+          </div>
+          <p class="panel-hint">Haz clic para añadir; clic derecho o mantén pulsado para editar o eliminar.</p>
+          <div class="media-list" id="media-list"></div>
+          <div class="media-empty" id="media-empty"><span>＋</span><p>Tus videos, audios e imágenes aparecerán aquí.</p></div>
+          <form class="title-form" id="title-form">
+            <input id="title-text" type="text" maxlength="180" placeholder="Escribe un título" aria-label="Texto del título" />
+            <button class="text-button" id="add-title" type="submit">＋ Añadir</button>
+          </form>
+          <div class="media-footer"><span id="asset-count">0 elementos</span></div>
+        </aside>
+
+        <section class="panel preview-panel" aria-labelledby="preview-title">
+          <div class="panel-heading preview-heading">
+            <div><p class="eyebrow">02 / PREVISUALIZACIÓN</p><h2 id="preview-title">Monitor</h2></div>
+            <span class="resolution-badge">1920 × 1080 <i>·</i> 30 FPS</span>
+          </div>
+          <div class="monitor">
+            <video id="preview-video" playsinline></video>
+            <img id="preview-image" alt="" />
+            <div class="title-overlay" id="preview-title-overlay"></div>
+            <div class="monitor-empty" id="monitor-empty"><span class="monitor-mark">✳</span><strong>Tu montaje, cuadro a cuadro.</strong><p>Añade medios a la línea de tiempo para empezar.</p></div>
+          </div>
+          <div class="transport">
+            <button class="transport-button" id="play-button" type="button" aria-label="Reproducir">▶</button>
+            <button class="transport-button secondary" id="stop-button" type="button" aria-label="Pausar">Ⅱ</button>
+            <output id="timecode">00:00.00</output>
+            <span class="transport-spacer"></span>
+            <span class="transport-note">VISTA PREVIA LOCAL</span>
+          </div>
+        </section>
+
+        <aside class="panel inspector-panel" aria-labelledby="inspector-title">
+          <div class="panel-heading">
+            <div><p class="eyebrow">03 / PROPIEDADES</p><h2 id="inspector-title">Inspector</h2></div>
+          </div>
+          <div class="inspector-content" id="inspector-content">
+            <div class="inspector-empty"><span>⌖</span><p>Selecciona un clip para editar sus propiedades.</p></div>
+          </div>
+          <div class="prototype-note"><span>✳</span><p>La exportación de video será la siguiente etapa del editor.</p></div>
+        </aside>
+      </section>
+
+      <section class="timeline-panel" aria-labelledby="timeline-title">
+        <div class="timeline-toolbar">
+          <div class="timeline-title"><p class="eyebrow">04 / MONTAJE</p><h2 id="timeline-title">Línea de tiempo</h2></div>
+          <div class="edit-controls" id="edit-controls" role="toolbar" aria-label="Edición de clips" hidden>
+            <button class="tool-button" id="split-clip" type="button" title="Dividir en el cabezal (S)" hidden>Dividir</button>
+            <button class="tool-button" id="copy-clip" type="button" title="Copiar clip (Ctrl/Cmd+C)" hidden>Copiar</button>
+            <button class="tool-button" id="paste-clip" type="button" title="Pegar clip (Ctrl/Cmd+V)" hidden>Pegar</button>
+          </div>
+          <div class="timeline-controls">
+            <div class="history-controls" role="toolbar" aria-label="Historial de edición">
+              <button class="tool-button" id="undo-action" type="button" aria-label="Deshacer (Ctrl+Z)" aria-keyshortcuts="Control+Z Meta+Z" title="Deshacer · Ctrl/Cmd+Z" disabled>↶</button>
+              <button class="tool-button" id="redo-action" type="button" aria-label="Rehacer (Ctrl+Shift+Z)" aria-keyshortcuts="Control+Shift+Z Meta+Shift+Z Control+Y Meta+Y" title="Rehacer · Ctrl/Cmd+Shift+Z" disabled>↷</button>
+              <details class="action-history">
+                <summary id="history-summary">Historial</summary>
+                <ol id="action-history-list" aria-label="Acciones de edición"></ol>
+              </details>
+            </div>
+            <button class="tool-button add-track-button" id="add-track" type="button">＋ Pista</button>
+            <button class="text-button" id="zoom-out" type="button" aria-label="Alejar timeline">−</button>
+            <input id="zoom-range" type="range" min="24" max="100" step="4" value="48" aria-label="Zoom de la línea de tiempo" />
+            <button class="text-button" id="zoom-in" type="button" aria-label="Acercar timeline">+</button>
+            <span id="zoom-label">48 px/s</span>
+          </div>
+        </div>
+        <div class="timeline-body">
+          <div class="track-labels" id="track-labels" role="group" aria-label="Pistas de la línea de tiempo">
+            <div class="track-label-list" id="track-label-list"></div>
+          </div>
+          <div class="timeline-scroll" id="timeline-scroll">
+            <div class="timeline-canvas" id="timeline-canvas">
+              <div class="timeline-ruler" id="timeline-ruler" role="group" tabindex="0" aria-keyshortcuts="ArrowLeft ArrowRight" aria-label="Regla de tiempo. Haz clic o arrastra para mover el cabezal; usa las flechas para ajustar."></div>
+              <div class="timeline-lanes" id="timeline-lanes"></div>
+              <div class="playhead" id="playhead"><span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="timeline-help">Reordena pistas con ↑/↓ o arrastrándolas. Clic derecho o mantén pulsado un clip para sus acciones. Arrastra clips entre pistas; el fantasma muestra el destino y evita colisiones. Clic en la regla mueve el cabezal; clic en un espacio vacío o Esc deselecciona. Ctrl/Cmd+Z deshace; Ctrl/Cmd+Shift+Z rehace.</p>
+      </section>
+      <div class="toast" id="toast" role="status" hidden></div>
+      <div class="context-menu" id="media-context-menu" role="group" aria-label="Acciones del medio" hidden>
+        <div id="media-context-actions" role="menu">
+          <button type="button" role="menuitem" data-action="add">Añadir al cabezal</button>
+          <button type="button" role="menuitem" data-action="rename">Renombrar</button>
+          <button type="button" role="menuitem" data-action="delete">Eliminar medio</button>
+        </div>
+        <div id="clip-context-actions" role="menu" hidden>
+          <button type="button" role="menuitem" data-action="copy-clip">Copiar clip</button>
+          <button type="button" role="menuitem" data-action="split-clip">Dividir en el cabezal</button>
+          <button type="button" role="menuitem" data-action="delete-clip">Eliminar clip</button>
+        </div>
+        <form id="media-rename-form" hidden>
+          <label for="media-rename-input">Nuevo nombre</label>
+          <input id="media-rename-input" type="text" maxlength="180" required />
+          <div>
+            <button type="submit">Guardar</button>
+            <button type="button" data-action="cancel-rename">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

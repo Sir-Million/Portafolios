@@ -1,0 +1,12 @@
+{
+  "title": "Landing del portafolio",
+  "description": "Portafolio web personal para presentar proyectos activos y experimentales, explicar qué hace cada uno y reunirlos en un solo lugar fácil de explorar.",
+  "category": "Proyecto principal",
+  "status": "Activo · Importante",
+  "tags": ["Importante", "Landing", "HTML", "JavaScript"],
+  "order": 0,
+  "cover": "/projects/portfolio-landing/cover.svg",
+  "visible": true,
+  "important": true,
+  "isLanding": true
+}

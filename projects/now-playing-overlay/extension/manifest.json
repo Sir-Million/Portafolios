@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Now Playing Overlay — YouTube",
+  "version": "0.1.0",
+  "description": "Detecta la reproducción de YouTube y la envía al Now Playing Overlay local.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqaQ9TP3t66tcwxfqbe03zmzSb1LA7EmhEJqQYigeTAQ2Sxjd1R/bNVSlFVB98HyXYbkVTPrpO4317pUNZAqqfgTRRrW+w0oK3x5GL1Pw4TzyfapOA7C2MPUpcC637NFyPOmSk2FWdlMH89HkfmOVSDkNPsuJdTVVdCJv0wegRPnpTpb/PcJFeLgU5YwjuaBFOOTXQvMQQtg+MFGwCFn22Q/6zHdO51jdsIx+O9eNP6Gr0VIqUsLZj6roRzcq/386vl/hH/x00D+r3IqNTXEl7uBglPJG0du6Hj7GHCj8rPKFykwfTr8rpT3B+1ksYMSevMp1hahAKCVT8pLqoiIe/wIDAQAB",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://youtube.com/*",
+    "https://www.youtube.com/*",
+    "https://m.youtube.com/*",
+    "http://localhost:3001/*",
+    "http://127.0.0.1:3001/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Diagnóstico Now Playing",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://youtube.com/watch*",
+        "https://www.youtube.com/watch*",
+        "https://m.youtube.com/watch*",
+        "https://www.youtube.com/shorts/*",
+        "https://m.youtube.com/shorts/*",
+        "https://www.youtube.com/live/*",
+        "https://m.youtube.com/live/*"
+      ],
+      "js": ["youtube.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

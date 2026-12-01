@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "slug": "portfolio-landing",
+  "name": "Landing del portafolio",
+  "classification": "important-project",
+  "status": "active",
+  "description": "Portafolio web personal que presenta proyectos activos y experimentales, cuenta el propósito detrás de cada uno y conecta con su creador.",
+  "purpose": "Servir como punto central para conocer el trabajo de Clark, explorar cada proyecto por separado y encontrar sus canales de contacto.",
+  "function": "Organiza y muestra los proyectos en una galería filtrable con accesos a sus páginas independientes, junto con una presentación personal y redes de contacto. Al seleccionar esta misma landing en la colección, muestra “Ya estás aquí” sin navegar; su ficha completa se encuentra en /projects/portfolio-landing/.",
+  "features": [
+    "Proyecto principal destacado en la colección",
+    "Tarjeta de la landing con confirmación animada sin navegación",
+    "Transición de carga antes de abrir otras tarjetas de proyecto",
+    "Ficha del proyecto en /projects/portfolio-landing/"
+  ],
+  "creator": {
+    "name": "Imma Sir Million",
+    "handles": ["@immasirmillion", "@imma.sir.million", "@ClarkJs"]
+  },
+  "collaborators": [],
+  "dates": {
+    "started": "2026-11-16",
+    "lastUpdated": "2026-11-16"
+  },
+  "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express"],
+  "tags": ["importante", "landing", "portafolio", "web"],
+  "links": {
+    "portfolio": "/",
+    "projectFolder": "/projects/portfolio-landing/",
+    "live": null,
+    "repository": null,
+    "documentation": null
+  },
+  "version": "1.3.0",
+  "license": null,
+  "updates": [
+    {
+      "date": "2026-11-16",
+      "version": "1.0.0",
+      "title": "Landing principal registrada como proyecto",
+      "details": "Se añadió una carpeta de proyecto propia, una tarjeta marcada como importante y un acceso que confirma con animación cuando ya estás en la landing."
+    },
+    {
+      "date": "2026-11-16",
+      "version": "1.1.0",
+      "title": "Transición de carga a la ficha",
+      "details": "Se añadió una pantalla de carga para abrir la ficha del proyecto."
+    },
+    {
+      "date": "2026-11-16",
+      "version": "1.2.0",
+      "title": "Transiciones entre proyectos",
+      "details": "Las otras tarjetas navegan después de la animación de carga; la tarjeta de la landing confirma que ya estás aquí y permanece en la portada."
+    },
+    {
+      "date": "2026-11-16",
+      "version": "1.3.0",
+      "title": "Presentación y transición refinadas",
+      "details": "Se añadió la carga inicial hasta que termina la carga real, se simplificó la transición, se muestra un proyecto aleatorio en el hero y se colocó la invitación de colaboración junto a la ilustración."
+    }
+  ]
+}

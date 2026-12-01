@@ -1,0 +1,87 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  padding: 0 10px 12px;
+  color: var(--vscode-foreground);
+  background: var(--vscode-sideBar-background);
+  font-family: var(--vscode-font-family);
+  font-size: var(--vscode-font-size);
+}
+
+.status {
+  margin: 8px 0 12px;
+  color: var(--vscode-descriptionForeground);
+}
+
+.status-error,
+.package-error {
+  color: var(--vscode-errorForeground);
+}
+
+.package {
+  padding: 10px 0;
+  border-top: 1px solid var(--vscode-panel-border);
+}
+
+.package h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.package-path {
+  margin: 3px 0 9px;
+  color: var(--vscode-descriptionForeground);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.script-list {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.script-list li {
+  display: grid;
+  gap: 3px;
+}
+
+.script-button {
+  width: 100%;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 2px;
+  color: var(--vscode-button-foreground);
+  background: var(--vscode-button-background);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.script-button:hover {
+  background: var(--vscode-button-hoverBackground);
+}
+
+.script-button:disabled {
+  color: var(--vscode-disabledForeground);
+  background: var(--vscode-button-secondaryBackground);
+  cursor: not-allowed;
+}
+
+.script-button:focus-visible {
+  outline: 1px solid var(--vscode-focusBorder);
+  outline-offset: 1px;
+}
+
+code {
+  padding-left: 8px;
+  color: var(--vscode-descriptionForeground);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="109" y1="63" x2="1150" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C56BFF"/>
+      <stop offset="1" stop-color="#6438B8"/>
+    </linearGradient>
+    <linearGradient id="card" x1="390" y1="205" x2="910" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#251832"/>
+      <stop offset="1" stop-color="#171020"/>
+    </linearGradient>
+    <filter id="shadow" x="292" y="112" width="696" height="634" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="20"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.08 0 0 0 0 0.11 0 0 0 0 0.1 0 0 0 0.2 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="800" fill="url(#wash)"/>
+  <circle cx="1060" cy="156" r="150" fill="#50F2DE"/>
+  <circle cx="1060" cy="156" r="178" stroke="#F4EFFF" stroke-opacity=".22"/>
+  <circle cx="203" cy="686" r="110" fill="#090712" fill-opacity=".45"/>
+  <path d="M0 571C226 493 359 772 618 684c258-89 410-98 662-15v131H0V571Z" fill="#F4EFFF" fill-opacity=".06"/>
+  <g filter="url(#shadow)">
+    <rect x="332" y="152" width="616" height="546" rx="13" fill="url(#card)"/>
+    <path d="M345 152h590a13 13 0 0 1 13 13v38H332v-38a13 13 0 0 1 13-13Z" fill="#090712"/>
+    <circle cx="358" cy="181" r="5" fill="#D487FF"/>
+    <circle cx="377" cy="181" r="5" fill="#50F2DE"/>
+    <circle cx="396" cy="181" r="5" fill="#BF55FF"/>
+    <rect x="530" y="171" width="220" height="19" rx="9.5" fill="#F4EFFF" fill-opacity=".12"/>
+    <text x="640" y="184" fill="#F4EFFF" fill-opacity=".72" font-family="monospace" font-size="9" text-anchor="middle">hello-world.local</text>
+    <text x="386" y="276" fill="#D487FF" font-family="monospace" font-size="12" letter-spacing="2">A LITTLE WEB EXPERIMENT</text>
+    <text x="386" y="367" fill="#F4EFFF" font-family="Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-6">Hello,</text>
+    <text x="386" y="445" fill="#F4EFFF" font-family="Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-6">world.</text>
+    <text x="390" y="491" fill="#AAA3BC" font-family="Arial, sans-serif" font-size="15">A tiny playground for little web ideas.</text>
+    <rect x="386" y="535" width="427" height="54" rx="4" fill="#171020" stroke="#F4EFFF" stroke-opacity=".16"/>
+    <text x="406" y="568" fill="#807792" font-family="monospace" font-size="12">Type your name here</text>
+    <rect x="386" y="608" width="130" height="42" rx="3" fill="#BF55FF"/>
+    <text x="451" y="634" fill="#090712" font-family="monospace" font-size="11" text-anchor="middle">SAY HELLO ↗</text>
+    <circle cx="853" cy="629" r="20" fill="#50F2DE"/>
+    <path d="M853 619v20M843 629h20" stroke="#090712" stroke-width="2"/>
+  </g>
+  <text x="1011" y="647" fill="#F4EFFF" font-family="monospace" font-size="10" letter-spacing="2">PLAY / LEARN / REPEAT</text>
+</svg>

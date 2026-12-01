@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "video-editor",
+  "name": "Editor de video",
+  "classification": "important-project",
+  "status": "in-progress",
+  "description": "Editor personal de video con biblioteca de medios, pistas genéricas multipista y previsualización.",
+  "purpose": "Crear una herramienta propia para organizar y editar videos, con una arquitectura que pueda pasar de uso local a un servidor dedicado.",
+  "function": "Importa medios al almacenamiento local del proyecto, permite organizarlos en pistas genéricas y guarda la estructura de edición en un archivo JSON versionado.",
+  "features": [
+    "Biblioteca local de videos, audio e imágenes",
+    "Añadir y eliminar pistas que aceptan cualquier tipo de medio",
+    "Mover, recortar, dividir, copiar y pegar clips",
+    "Ajustar brillo, contraste y saturación de clips de imagen y video con vista previa",
+    "Guardado automático local del proyecto"
+  ],
+  "creator": {
+    "name": "Imma Sir Million",
+    "handles": ["@immasirmillion", "@imma.sir.million", "@ClarkJs"]
+  },
+  "collaborators": [],
+  "dates": {
+    "started": "2026-11-16",
+    "lastUpdated": "2026-11-18"
+  },
+  "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express"],
+  "tags": ["editor", "video", "multipista", "herramienta-local"],
+  "links": {
+    "portfolio": "/projects/video-editor/",
+    "live": null,
+    "repository": null,
+    "documentation": null
+  },
+  "version": "0.3.0",
+  "license": null,
+  "updates": [
+    {
+      "date": "2026-11-16",
+      "version": "0.1.0",
+      "title": "Base local del editor",
+      "details": "Se añadió la interfaz multipista, importación de medios, edición básica, previsualización y guardado local."
+    },
+    {
+      "date": "2026-11-18",
+      "version": "0.2.0",
+      "title": "Pistas genéricas y herramientas de edición",
+      "details": "Se añadieron pistas configurables compatibles con proyectos existentes, división y copia/pegado de clips, filtros de imagen en vista previa y una interfaz más sobria."
+    },
+    {
+      "date": "2026-11-18",
+      "version": "0.3.0",
+      "title": "Migración de pistas heredadas",
+      "details": "Las pistas con tipo específico se normalizan a nombres genéricos al cargar el proyecto, conservando sus IDs y clips."
+    }
+  ]
+}

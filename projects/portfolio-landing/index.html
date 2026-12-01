@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090712" />
+    <meta name="description" content="Proyecto principal: la landing que reúne los proyectos del portafolio." />
+    <title>Landing del portafolio — Proyecto principal</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="/loading.css" />
+    <script src="/project-loader.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar shell">
+      <a class="wordmark" href="/" aria-label="Volver al portafolio"><img src="/assets/mark.svg" alt="" /><span>PROYECTOS<span>/</span>WEB</span></a>
+      <span class="project-badge"><i></i> PROYECTO PRINCIPAL</span>
+      <a class="back-link" href="/">VOLVER A LA LANDING <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="project-hero shell" aria-labelledby="project-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 01 / PROYECTO ACTIVO</p>
+          <h1 id="project-title">Ideas con<br /><em>vida propia.</em></h1>
+          <p class="lead">Esta es la landing principal del portafolio: el punto de entrada para explorar proyectos, conocer por qué existen y descubrir a la persona detrás de cada idea.</p>
+          <p class="project-route"><span>RUTA</span> <code>/projects/portfolio-landing/</code></p>
+          <div class="hero-actions"><a class="primary-action" href="/">VOLVER A EXPLORAR <span aria-hidden="true">↗</span></a><a class="secondary-action" href="/projects/hello-world/">VER DEMO TÉCNICA <span aria-hidden="true">↗</span></a></div>
+        </div>
+
+        <div class="hero-art" aria-label="Vista conceptual de la landing del portafolio">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="art-window">
+            <div class="window-top"><span><i></i><i></i><i></i></span><span>PROYECTOS / WEB</span><b>01</b></div>
+            <div class="window-body"><small>UN ARCHIVO VIVO DE IDEAS WEB</small><strong>Ideas con<br /><em>vida propia.</em></strong><div class="window-links"><span>PROYECTOS</span><span>EL ESPACIO</span><span>CONTACTO</span></div></div>
+          </div>
+          <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
+          <span class="art-caption">UNA LANDING / MUCHAS IDEAS</span>
+        </div>
+      </section>
+
+      <section class="project-details shell" aria-labelledby="details-title">
+        <div class="section-heading"><div><p class="eyebrow">QUÉ HACE ESTE PROYECTO</p><h2 id="details-title">Una entrada.<br /><em>Tres formas de explorar.</em></h2></div><p>La página organiza el trabajo en un solo lugar y mantiene cada proyecto en su propio espacio.</p></div>
+        <div class="detail-grid">
+          <article><span>01 / ARCHIVO</span><h3>Proyectos a la vista</h3><p>La portada descubre cada carpeta y la convierte en una tarjeta con su propósito, estado y acceso.</p></article>
+          <article><span>02 / CONTEXTO</span><h3>Ideas con intención</h3><p>Una sección cuenta qué impulsa el espacio y cómo las ideas pasan de una pregunta a algo que puedes probar.</p></article>
+          <article><span>03 / PERSONA</span><h3>Detrás del código</h3><p>La landing reúne la presentación del creador y sus redes, cada una con un objetivo distinto.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer shell"><span>LANDING DEL PORTAFOLIO <i>·</i> PROYECTO PRINCIPAL</span><a href="/">VOLVER A PROYECTOS ↑</a></footer>
+    <div class="page-transition is-loading is-boot" id="page-transition" role="status" aria-live="polite" aria-label="Cargando proyecto">
+      <div class="transition-content"><div class="transition-mark-wrap"><img class="transition-mark" src="/assets/mark.svg" alt="" /></div><div class="transition-progress" aria-hidden="true"><span></span></div></div>
+    </div>
+  </body>
+</html>

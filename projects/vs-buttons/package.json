@@ -1,0 +1,55 @@
+{
+  "name": "package-scripts-panel",
+  "displayName": "Package Scripts Panel",
+  "description": "Detect and run package.json scripts from a VS Code sidebar.",
+  "version": "0.1.0",
+  "publisher": "local-dev",
+  "extensionDependencies": [
+    "vscode.npm"
+  ],
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onView:packageScriptsPanel.view"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "packageScriptsPanel",
+          "title": "Package Scripts",
+          "icon": "resources/package-scripts.svg"
+        }
+      ]
+    },
+    "views": {
+      "packageScriptsPanel": [
+        {
+          "id": "packageScriptsPanel.view",
+          "name": "Scripts"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "packageScriptsPanel.refresh",
+        "title": "Package Scripts: Refresh",
+        "icon": "$(refresh)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "packageScriptsPanel.refresh",
+          "when": "view == packageScriptsPanel.view",
+          "group": "navigation"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111116" />
+    <meta name="description" content="Configura y previsualiza tu tarjeta Now Playing para OBS." />
+    <title>Now Playing Overlay — Portafolio</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body class="dashboard-body">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Volver al portafolio">
+        <img src="/assets/mark.svg" alt="" />
+        <span>NOW PLAYING<span class="brand-divider">/</span>OBS</span>
+      </a>
+      <div class="topbar-status" aria-label="Estado del sistema">
+        <span class="status-chip" id="server-status"><i></i><span>Conectando al servidor…</span></span>
+        <span class="status-chip status-chip-muted" id="source-status"><i></i><span>Extensión no detectada</span></span>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">PANEL DE CONTROL <span>·</span> LOCAL</p>
+          <h1>Now Playing Overlay</h1>
+          <p class="page-description">Tu reproducción actual, lista para OBS.</p>
+        </div>
+        <a class="button button-quiet" href="/" aria-label="Volver al portafolio">Volver al portafolio <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="overview-grid" aria-label="Reproducción y vista previa">
+        <article class="panel current-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 / FUENTE</p>
+              <h2>Reproducción actual</h2>
+            </div>
+            <span class="live-label" id="playback-state" role="status" aria-label="Esperando fuente"><i aria-hidden="true"></i><span class="visually-hidden">Esperando fuente</span></span>
+          </div>
+          <div class="current-content">
+            <section class="video-preview" id="video-preview" aria-label="Vista previa del vídeo" hidden>
+              <div class="video-preview-frame">
+                <div id="video-player-host"></div>
+                <img id="video-preview-poster" class="video-preview-poster" alt="Miniatura del vídeo" hidden />
+              </div>
+              <div class="video-check-row">
+                <span id="video-check-status" role="status">Comprobando disponibilidad…</span>
+                <button class="text-button" id="check-video-again" type="button">Comprobar de nuevo</button>
+              </div>
+            </section>
+            <div class="card-host current-card-host" id="current-card" aria-live="polite"></div>
+            <div class="empty-note" id="current-empty">
+              <span class="empty-icon" aria-hidden="true">◉</span>
+              <div><strong>Esperando reproducción</strong><p>Cuando la extensión esté activa, el vídeo aparecerá aquí automáticamente.</p></div>
+            </div>
+            <div class="current-details">
+              <span id="last-updated">Sin eventos recibidos</span>
+              <a class="text-link" id="video-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Abrir vídeo <span aria-hidden="true">↗</span></a>
+            </div>
+            <section class="playlist-preview" id="playlist-preview" aria-label="Vista previa de la lista de reproducción" hidden>
+              <div class="playlist-heading">
+                <a class="text-link" id="playlist-link" href="#" target="_blank" rel="noopener noreferrer">Abrir lista ↗</a>
+              </div>
+              <ol class="playlist-items" id="playlist-items"></ol>
+            </section>
+          </div>
+        </article>
+
+        <article class="panel preview-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 / DISEÑO</p>
+              <h2>Vista previa</h2>
+            </div>
+            <button class="text-button" id="test-preview" type="button">Probar diseño</button>
+          </div>
+          <div class="preview-stage" id="preview-stage" data-position="right">
+            <div class="card-host preview-card-host" id="preview-card"></div>
+            <p class="preview-caption" id="preview-caption">Transparencia simulada · 800 × 430 px</p>
+          </div>
+          <p class="supporting-copy">La vista previa refleja las tarjetas Now Playing y lista de la fuente de navegador en OBS.</p>
+        </article>
+      </section>
+
+      <section class="panel appearance-panel" id="appearance">
+        <div class="section-heading section-heading-stacked">
+          <div>
+            <p class="eyebrow">03 / PERSONALIZACIÓN</p>
+            <h2>Apariencia</h2>
+          </div>
+          <p>Los cambios se guardan automáticamente en este equipo.</p>
+        </div>
+        <form class="settings-form" id="settings-form">
+          <fieldset>
+            <legend>Composición</legend>
+            <label class="select-control"><span>Alinear overlay</span><select name="alignment"><option value="left">Izquierda</option><option value="center">Centro</option><option value="right" selected>Derecha</option></select></label>
+            <label class="range-control"><span>Ancho de tarjeta <output id="card-width-output">480 px</output></span><input name="cardWidth" type="range" min="320" max="520" step="10" value="480" /></label>
+            <label class="range-control"><span>Tamaño de portada <output id="cover-size-output">88 px</output></span><input name="coverSize" type="range" min="56" max="112" step="4" value="88" /></label>
+            <label class="range-control"><span>Radio de esquina <output id="radius-output">14 px</output></span><input name="borderRadius" type="range" min="0" max="32" step="2" value="14" /></label>
+            <label class="range-control"><span>Tamaño del título <output id="title-size-output">18 px</output></span><input name="titleSize" type="range" min="12" max="28" step="1" value="18" /></label>
+            <label class="range-control"><span>Opacidad de fondo <output id="opacity-output">94%</output></span><input name="backgroundOpacity" type="range" min="0" max="100" step="1" value="94" /></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Colores</legend>
+            <label class="color-control"><span>Fondo de tarjeta</span><input name="backgroundColor" type="color" value="#191a21" /></label>
+            <label class="color-control"><span>Texto principal</span><input name="primaryTextColor" type="color" value="#f2f2f5" /></label>
+            <label class="color-control"><span>Texto secundario</span><input name="secondaryTextColor" type="color" value="#a4a4b2" /></label>
+            <label class="color-control"><span>Acento</span><input name="accentColor" type="color" value="#9475f5" /></label>
+            <label class="color-control"><span>Barra de progreso</span><input name="progressColor" type="color" value="#9475f5" /></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Elementos visibles</legend>
+            <label class="toggle-control"><input name="showCover" type="checkbox" checked /><span class="toggle-mark"></span><span>Portada</span></label>
+            <label class="toggle-control"><input name="showChannel" type="checkbox" checked /><span class="toggle-mark"></span><span>Canal</span></label>
+            <label class="toggle-control"><input name="showProgress" type="checkbox" checked /><span class="toggle-mark"></span><span>Barra de progreso</span></label>
+            <label class="toggle-control"><input name="showTime" type="checkbox" checked /><span class="toggle-mark"></span><span>Tiempo</span></label>
+            <label class="toggle-control"><input name="showStatus" type="checkbox" checked /><span class="toggle-mark"></span><span>Estado de reproducción</span></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Movimiento y comportamiento</legend>
+            <label class="select-control"><span>Transición</span><select name="animation"><option value="none">Ninguna</option><option value="fade" selected>Desvanecer</option><option value="slide">Deslizar</option></select></label>
+            <label class="toggle-control"><input name="keepWhenPaused" type="checkbox" checked /><span class="toggle-mark"></span><span>Mantener al pausar</span></label>
+            <label class="toggle-control"><input name="hideWhenIdle" type="checkbox" checked /><span class="toggle-mark"></span><span>Ocultar sin reproducción</span></label>
+            <button class="button button-quiet reset-button" id="reset-settings" type="button">Restaurar valores iniciales</button>
+          </fieldset>
+        </form>
+        <p class="save-message" id="settings-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="integration-grid" id="obs">
+        <article class="panel obs-panel">
+          <div class="section-heading">
+            <div><p class="eyebrow">04 / INTEGRACIÓN</p><h2>Fuente de navegador en OBS</h2></div>
+            <span class="obs-mark" aria-hidden="true">OBS</span>
+          </div>
+          <p class="supporting-copy">Añade esta dirección como fuente de navegador para mostrar Now Playing y la lista en tarjetas separadas.</p>
+          <div class="copy-row">
+            <code id="overlay-url">Cargando dirección local…</code>
+            <button class="button button-primary" id="copy-overlay-url" type="button">Copiar URL</button>
+          </div>
+          <div class="obs-meta">
+            <span><strong>800 × 430 px</strong><small>Dimensiones recomendadas</small></span>
+            <a class="text-link" id="open-overlay" href="/projects/now-playing-overlay/overlay" target="_blank" rel="noopener noreferrer">Abrir vista previa <span aria-hidden="true">↗</span></a>
+          </div>
+          <details class="obs-instructions">
+            <summary>Instrucciones para añadirlo a OBS</summary>
+            <ol>
+              <li>Copia la URL de arriba y, en OBS, añade una fuente <strong>Navegador</strong>.</li>
+              <li>Pega la URL y configura el ancho en <strong>800 px</strong> y el alto en <strong>430 px</strong>.</li>
+              <li>El fondo ya es transparente; el overlay se ancla a la derecha por defecto.</li>
+              <li>Si cambias la alineación o el diseño aquí, se actualizará también en OBS.</li>
+            </ol>
+          </details>
+        </article>
+
+        <article class="panel diagnostics-panel">
+          <div class="section-heading">
+            <div><p class="eyebrow">05 / SISTEMA</p><h2>Diagnóstico</h2></div>
+          </div>
+          <dl class="diagnostics-list">
+            <div><dt>Servidor local</dt><dd id="diagnostic-server">Conectando…</dd></div>
+            <div><dt>Extensión</dt><dd id="diagnostic-extension">Sin señal reciente</dd></div>
+            <div><dt>Último evento</dt><dd id="diagnostic-event">Ninguno</dd></div>
+            <div><dt>Clientes del overlay</dt><dd id="diagnostic-clients">0</dd></div>
+            <div class="diagnostic-error" id="diagnostic-error-row" hidden><dt>Último error</dt><dd id="diagnostic-error"></dd></div>
+          </dl>
+          <div class="extension-setup">
+            <button class="text-button" id="show-extension-token" type="button">Copiar token manual <span aria-hidden="true">＋</span></button>
+            <div class="token-panel" id="extension-token-panel" hidden>
+              <p>La extensión obtiene el token automáticamente. Cópialo solo si necesitas configurarla manualmente y no lo compartas.</p>
+              <div class="copy-row"><code id="extension-token">••••••••••••••••</code><button class="button button-quiet" id="copy-extension-token" type="button">Copiar</button></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <footer class="dashboard-footer"><span>Estado local · Vista previa silenciada</span><a href="/">Portafolio <span aria-hidden="true">↗</span></a></footer>
+      <div class="toast" id="toast" role="status" hidden></div>
+    </main>
+  </body>
+</html>
